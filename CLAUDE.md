@@ -32,7 +32,7 @@ pnpm build            # tsc -> dist/esm
 pnpm test             # node:test via tsx (src/**/*.test.ts, tests/unit)
 pnpm test:conformance # spawns the Go grpc-gateway echo server (needs go)
 pnpm gen              # regenerate src/gen + tests/gen
-pnpm lint             # ls-lint + eslint
+pnpm lint             # ls-lint + oxlint
 pnpm format           # prettier
 ```
 
